@@ -1,0 +1,16 @@
+
+
+Student_Info CSV :
+
+imp_band 
+> ? removes
+> % 
+
+age_band 
+
+dtype - gender , highest_education, final result, disability-> categorical 
+
+Assessmensts CSV : 
+TMA = Teacher Marked Assesments
+CMA = Computer Marked Assesments
+column name = date => assessment _date

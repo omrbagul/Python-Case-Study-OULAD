@@ -1,0 +1,10 @@
+PS D:\PGCP-BDA\OULAD Repo\Python-Case-Study-OULAD> git lfs --version
+git-lfs/3.8.0 (GitHub; windows amd64; go 1.27.0; git aece9221)
+PS D:\PGCP-BDA\OULAD Repo\Python-Case-Study-OULAD> git lfs install
+Updated Git hooks.
+Git LFS initialized.
+PS D:\PGCP-BDA\OULAD Repo\Python-Case-Study-OULAD> git lfs track "studentVLe.csv"
+Tracking "studentVLe.csv"
+PS D:\PGCP-BDA\OULAD Repo\Python-Case-Study-OULAD> git add .gitattributes
+PS D:\PGCP-BDA\OULAD Repo\Python-Case-Study-OULAD> git log --all -- "studentVLe.csv"
+PS D:\PGCP-BDA\OULAD Repo\Python-Case-Study-OULAD> 

@@ -1,0 +1,5 @@
+Dear Students,
+Please find the attached document, where in you are assigned mentors, batch wise and provided with the case studies to work with in 3-4 weeks alligned with your Python module. 
+Read the problem statement carefully, explore the datasets and work on the the case studies.
+Submit final summary reports with your findings along with the python notebook (.ipynb) files to your respective mentors.
+You can seek help of your lab coordinator during labs. Try to do it on your own without relying much on Internet except for the datasets.

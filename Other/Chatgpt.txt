@@ -1,0 +1,9 @@
+
+
+avg_submission_delay
+avg_score
+
+final_result = withdrawn
+
+
+round up values columns =
